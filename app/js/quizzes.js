@@ -1,0 +1,147 @@
+// Quizzes dos vídeos, trazidos do IFlearn original (Elielson Mesquita), com correções de digitação e gabarito.
+export const QUIZZES = [
+  { "id":"q-g1","topic":"Grammar lessons","title":"Hello, everybody!","about":"To be: affirmative, contractions, personal pronouns","yt":"A-8cnLZ9rhc","next":"p-be-1", "questions": [
+    {"q":"It ___ a beautiful day today.","o":["are","is","am","be"],"a":"is"},
+    {"q":"I can't talk now, I ___ busy!","o":["'s","'re","'m","'be"],"a":"'m"},
+    {"q":"We ___ students.","o":["are","is","am","be"],"a":"are"},
+    {"q":"He ___ sleepy","o":["'s","'re","'m","'be"],"a":"'s"},
+    {"q":"Daniel and Yasmin ___ confused.","o":["are","'re","am","is"],"a":"are"},
+    {"q":"They ___ thirsty.","o":["be","'re","am","is"],"a":"'re"},
+    {"q":"Monica and I ___ hungry.","o":["are","'re","am","'m"],"a":"are"},
+    {"q":"Sheldon ___ nervous.","o":["be","'re","'m","'s"],"a":"'s"},
+    {"q":"I ___ a vegetarian.","o":["be","'re","'m","'s"],"a":"'m"},
+    {"q":"We ___ friends.","o":["are","is","am","be"],"a":"are"}
+  ] },
+  { "id":"q-g2","topic":"Grammar lessons","title":"Meeting people","about":"To be: questions, negatives, short answers","yt":"KWFZZg1fCqA","next":"p-be-2", "questions": [
+    {"q":"It ___ a good day today.","o":["aren't","isn't","'m not","be not"],"a":"isn't"},
+    {"q":"I can talk now, I ___ busy.","o":["aren't","isn't","'m not","be not"],"a":"'m not"},
+    {"q":"We ___ students, we are teachers.","o":["aren't","isn't","'m not","be not"],"a":"aren't"},
+    {"q":"He ___ sleepy","o":["aren't","isn't","'m not","are not"],"a":"isn't"},
+    {"q":"___ they confused?","o":["Are","'Re","Am","Is"],"a":"Are"},
+    {"q":"___ your dog thirsty?","o":["Be","Are","Am","Is"],"a":"Is"},
+    {"q":"___ I right?","o":["Are","Be","Am","Is"],"a":"Am"},
+    {"q":"Homer ___ nervous.","o":["ben't","'ren't","amn't","isn't"],"a":"isn't"},
+    {"q":"I ___ a vegetarian.","o":["be not","'re not","'m not","is not"],"a":"'m not"},
+    {"q":"___ you friends?","o":["Are","Is","Am","Be"],"a":"Are"}
+  ] },
+  { "id":"q-g3","topic":"Grammar lessons","title":"The world of work","about":"Present simple: he, she, it","yt":"q7wbdKkBkGE","next":"p-does", "questions": [
+    {"q":"My brother ___ three languages fluently.","o":["speaks","speak","speaked","spoken"],"a":"speaks"},
+    {"q":"Ryan ___ to church every Sunday.","o":["go","gos","goes","goed"],"a":"goes"},
+    {"q":"My sister ___ her homework after school.","o":["do","doesn't","does","does not"],"a":"does"},
+    {"q":"My father ___ fast food.","o":["like","doesn't","don't like","doesn't like"],"a":"doesn't like"},
+    {"q":"___ Sarah want to come with us?","o":["Does","Do","Don't","Want"],"a":"Does"},
+    {"q":"___ your sister have a dog?","o":["Doesn't","Do","Don't","Did"],"a":"Doesn't"},
+    {"q":"He never ___ me.","o":["don't call","doesn't call","doesn't calls","calls"],"a":"calls"},
+    {"q":"She always ___ her umbrella with her.","o":["don't carry","carry","carrys","carries"],"a":"carries"},
+    {"q":"My uncle ___ a lot of money.","o":["earn","don't earn","doesn't earn","doesn't earns"],"a":"doesn't earn"},
+    {"q":"That baby ___ so much.","o":["cry","cries","crys","cryes"],"a":"cries"}
+  ] },
+  { "id":"q-g4","topic":"Grammar lessons","title":"Take it easy!","about":"Present simple: I, you, we, they","yt":"eY0oGsM-fgE","next":"p-do", "questions": [
+    {"q":"Do you ___ chocolate milk?","o":["like","likes","liked","is liking"],"a":"like"},
+    {"q":"We ___ not want to go to the movies.","o":["do","don't","does","doesn't"],"a":"do"},
+    {"q":"I ___ it.","o":["don't likes","doesn't like","does likes","like"],"a":"like"},
+    {"q":"They ___ here very often.","o":["don't come","doesn't comes","doesn't come","doesn't came"],"a":"don't come"},
+    {"q":"John and Mary ___ twice a week.","o":["comes","does","come","coming"],"a":"come"},
+    {"q":"I ___ mind at all.","o":["not","no","don't","doesn't"],"a":"don't"},
+    {"q":"___ they play football every weekend?","o":["Do","Doesn't","Does","Are"],"a":"Do"},
+    {"q":"You always ___ umbrella at home.","o":["forgets","forgot","forgotten","forget"],"a":"forget"},
+    {"q":"___ spend a lot of money, John!","o":["Doesn't","Don't","Does","Did"],"a":"Don't"},
+    {"q":"Please, ___ me.","o":["helps","help","helping","helped"],"a":"help"}
+  ] },
+  { "id":"q-g5","topic":"Grammar lessons","title":"Where do you live?","about":"There is, there are, a, an, some, any","yt":"_Yu9sRi0jM4","next":"p-some", "questions": [
+    {"q":"He is ___ boy.","o":["a","an","some","any"],"a":"a"},
+    {"q":"I have ___ umbrella.","o":["a","an","some","any"],"a":"an"},
+    {"q":"I have ___ apples in my bag.","o":["a","an","some","any"],"a":"some"},
+    {"q":"John doesn't have ___ car.","o":["a","an","some","any"],"a":"a"},
+    {"q":"There aren't ___ eggs.","o":["a","an","some","any"],"a":"any"},
+    {"q":"That's ___ hour we've been waiting!","o":["a","an","some","any"],"a":"an"},
+    {"q":"Do you have ___ brothers and sisters?","o":["a","an","some","any"],"a":"any"},
+    {"q":"I bought ___ new house yesterday.","o":["a","an","some","any"],"a":"a"},
+    {"q":"There are ___ pens in that drawer.","o":["a","an","some","any"],"a":"some"},
+    {"q":"Do you have to wear ___ uniform at school?","o":["a","an","some","any"],"a":"a"}
+  ] },
+  { "id":"q-g6","topic":"Grammar lessons","title":"Can you speak English?","about":"Can, could, was, were","yt":"7rZo0Vx5nWg","next":"p-was", "questions": [
+    {"q":"He ___ just a boy when he started working.","o":["can","could","was","were"],"a":"was"},
+    {"q":"I ___ not very happy yesterday.","o":["can","could","was","were"],"a":"was"},
+    {"q":"They ___ very enthusiastic about the idea.","o":["weren't","wasn't","was","can"],"a":"weren't"},
+    {"q":"I ___ swim when I was 5 years old.","o":["can","could","was","were"],"a":"could"},
+    {"q":"Mary ___ at home yesterday.","o":["weren't","wasn't","can't","couldn't"],"a":"wasn't"},
+    {"q":"He's very clever. He ___ do it.","o":["weren't","wasn't","can","was"],"a":"can"},
+    {"q":"He could speak English when he was a child, but now he ___ speak it at all.","o":["can't","could","was","were"],"a":"can't"},
+    {"q":"We ___ home yesterday.","o":["weren't","wasn't","can't","couldn't"],"a":"weren't"},
+    {"q":"___ he at the party yesterday?","o":["Can","Could","Was","Were"],"a":"Was"},
+    {"q":"___ you do me a favour, please?","o":["Weren't","Could","Was","Were"],"a":"Could"}
+  ] },
+  { "id":"q-x1","topic":"English with TV","title":"Extr@ 1: Hector's arrival, part 1","yt":"k89GF-i_Eyg", "questions": [
+    {"q":"Bridget and Annie:","o":["are neighbours.","share a flat.","are very similar.","are sisters."],"a":"share a flat."},
+    {"q":"Hector and Bridget:","o":["are old friends.","used to write to each other.","live in the same flat.","are in a relationship."],"a":"used to write to each other."},
+    {"q":"Nick and Hector","o":["are the same nationality.","come from different countries.","look very similar.","are cousins."],"a":"come from different countries."},
+    {"q":"How does Bridget feel about Nick watching her ride her exercise bike?","o":["She likes it.","She doesn't like it.","She's used to it.","She doesn't mind."],"a":"She doesn't like it."},
+    {"q":"What do the girls think when they see Hector come out of the bathroom?","o":["They are impressed.","They are unimpressed.","They have no opinion.","They are scared."],"a":"They are impressed."},
+    {"q":"When Hector arrives at the door, he's wearing ___.","o":["a suit and tie","sunglasses","pyjamas","a tracksuit"],"a":"a suit and tie"},
+    {"q":"Hector wants to ___ with Bridget and Annie.","o":["visit","live","stay","go out"],"a":"stay"},
+    {"q":"He is going to arrive ___.","o":["today","tomorrow","next week","in November"],"a":"today"},
+    {"q":"Bridget has an ___ in the flat.","o":["dog","bedroom","exercise bike","sofa"],"a":"exercise bike"},
+    {"q":"Bridget gets very ___ with Nick when he uses her exercise bike.","o":["friendly","angry","happy","sad"],"a":"angry"}
+  ] },
+  { "id":"q-x2","topic":"English with TV","title":"Extr@ 1: Hector's arrival, part 2","yt":"mGCpd2908Ys", "questions": [
+    {"q":"Hector has a lot of ___ at home in Argentina.","o":["cars","horses","games","friends"],"a":"cars"},
+    {"q":"Hector must sleep ___.","o":["on the floor","in the lounge","on a sofa","at Nick's house"],"a":"on a sofa"},
+    {"q":"In the bathroom the girls talk about ___.","o":["Nick","Charley","Annie","Hector"],"a":"Hector"},
+    {"q":"Nick is ___ that Hector thinks he's a butler.","o":["scared","angry","happy","sad"],"a":"angry"},
+    {"q":"Hector arrives ___ for the first time.","o":["in Argentina","at the mall","at school","at the flat"],"a":"at the flat"},
+    {"q":"At first, Bridget and Annie think Hector is ___.","o":["handsome","rich","strange","charming"],"a":"strange"},
+    {"q":"Nick teaches Hector some ___.","o":["useful English expressions","wrong English expressions","bad words","English songs"],"a":"wrong English expressions"},
+    {"q":"Nick finds out about Hector from ___.","o":["a magazine","the tv","a billboard","the internet"],"a":"a magazine"},
+    {"q":"Bridget and Annie don't know about ___.","o":["Hector's dog","Hector's family","Hector's friends","Hector's school"],"a":"Hector's family"},
+    {"q":"Nick invites Hector to ___ his flat.","o":["see","clean","visit","live in"],"a":"live in"}
+  ] },
+  { "id":"q-x3","topic":"English with TV","title":"Extr@ 2: Hector goes shopping, part 1","yt":"S060IB-OvL4", "questions": [
+    {"q":"Hector wants to buy some clothes for ___.","o":["Nick","Annie","Bridget","himself"],"a":"himself"},
+    {"q":"Don't answer the phone, it might be ___.","o":["The tarantula","Charley","Annie","Hector"],"a":"The tarantula"},
+    {"q":"Who is going shopping ___?","o":["Nick","Annie","Bridget","all Hector's friends"],"a":"all Hector's friends"},
+    {"q":"Hector needs ___.","o":["new clothes","dog food","a car","a cat"],"a":"new clothes"},
+    {"q":"Annie and Bridget have ___.","o":["a boyfriend","a problem","a cold","a cat"],"a":"a cold"},
+    {"q":"Nick thinks that Hector should dress like ___.","o":["a businessman","a cowboy","a rich person","a biker"],"a":"a biker"},
+    {"q":"Annie thinks that Hector should dress like ___.","o":["a businessman","a cowboy","a rich person","a biker"],"a":"a cowboy"},
+    {"q":"Annie is going to buy eggs, lemons and dog food ___.","o":["from a magazine","on the phone","at a supermarket","on the internet"],"a":"on the internet"},
+    {"q":"Hector's pyjamas are ___.","o":["green","brown","red","blue"],"a":"brown"},
+    {"q":"Bridget thinks that Hector should dress ___.","o":["in designer clothes","like a biker","like a cowboy","like a businessman"],"a":"in designer clothes"}
+  ] },
+  { "id":"q-x4","topic":"English with TV","title":"Extr@ 2: Hector goes shopping, part 2","yt":"j3aT65UFBUs", "questions": [
+    {"q":"Why is Bridget measuring Hector's chest?","o":["She wants to make some clothes for him.","She wants to buy some clothes for him.","She wants to see how strong he is.","She wants to see how fat he is."],"a":"She wants to buy some clothes for him."},
+    {"q":"Who calls?","o":["The tarantula","Charley","Annie","Hector"],"a":"The tarantula"},
+    {"q":"What does Nick buy for Hector?","o":["a shirt","a pair of trousers","a leather jacket","a pair of shoes"],"a":"a pair of shoes"},
+    {"q":"Hector buys ___.","o":["ten melons","a dog","a car","a cat"],"a":"ten melons"},
+    {"q":"Hector also buys ___.","o":["144 eggs","a dog","a car","a cat"],"a":"144 eggs"},
+    {"q":"Hector bought ___.","o":["400 tins of dog food","40 tins of dog food","4 tins of dog food","14 tins of dog food"],"a":"400 tins of dog food"},
+    {"q":"What does Annie buy for Hector?","o":["a shirt","a pair of trousers","a leather jacket","a pair of shoes"],"a":"a shirt"},
+    {"q":"Hector shops for things ___.","o":["from a magazine","on the phone","at a supermarket","on the internet"],"a":"on the internet"},
+    {"q":"Hector goes shopping with ___?","o":["Nick","Annie","Bridget","none of them"],"a":"none of them"},
+    {"q":"Hector looks ___ in the new outfit.","o":["great","sad","fat","tall"],"a":"great"}
+  ] },
+  { "id":"q-x5","topic":"English with TV","title":"Extr@ 3: Hector has a date, part 1","yt":"5IJ0Br-wABI", "questions": [
+    {"q":"Annie is browsing on a ___.","o":["dating site","online store","cat video website","news website"],"a":"dating site"},
+    {"q":"Bridget wants Hector to ___ with her.","o":["dance","walk","exercise","sing"],"a":"exercise"},
+    {"q":"Annie gets ___","o":["a shirt","a pair of trousers","three messages","a pair of shoes"],"a":"three messages"},
+    {"q":"After the exercise, Hector is very ___.","o":["sad","tired","boring","shy"],"a":"tired"},
+    {"q":"Annie needs to check her ___.","o":["bank account","phone","car","emails"],"a":"emails"},
+    {"q":"Annie wants to find ___ online.","o":["a shirt","a boyfriend","a leather jacket","a pair of shoes"],"a":"a boyfriend"},
+    {"q":"Bridget and Annie go ___.","o":["to the gym","shopping","to church","to the cinema"],"a":"to the gym"},
+    {"q":"Bridget asks Hector to do ___.","o":["the dishes","the washing","the cleaning","the chores"],"a":"the washing"},
+    {"q":"Hector is watching ___.","o":["cartoons","a movie","a tv show","an exercise video"],"a":"an exercise video"},
+    {"q":"Hector doesn't know what a ___ is.","o":["taxi driver","taxi cab","taxidermist","taxi"],"a":"taxidermist"}
+  ] },
+  { "id":"q-x6","topic":"English with TV","title":"Extr@ 3: Hector has a date, part 2","yt":"_KM6TiASSnk", "questions": [
+    {"q":"What is the name of Bridget's perfume?","o":["Garden wall","Garden Spray","Garden Romance","Garden Flower"],"a":"Garden Romance"},
+    {"q":"What kind of wash does Hector select on the washing machine?","o":["hot","very hot","cold","very cold"],"a":"very hot"},
+    {"q":"How many girls reply to Nick's email?","o":["more than 600","only one","two","three"],"a":"more than 600"},
+    {"q":"What is the name of the magazine Nick is reading?","o":["Darling","Dear","Dorothy","Sugar"],"a":"Darling"},
+    {"q":"Nick and Hector go out ___.","o":["shopping","to celebrate","dancing","to the cinema"],"a":"to celebrate"},
+    {"q":"Annie finds her plant ___.","o":["dead","alive","outside","in the oven"],"a":"dead"},
+    {"q":"Bridget finds her perfume ___.","o":["empty","broken","outside","in the oven"],"a":"empty"},
+    {"q":"The girls ___ all the messages.","o":["read","write","ignore","delete"],"a":"delete"},
+    {"q":"Bridget and Annie go ___.","o":["to the gym","shopping","to a cybercafe","to the cinema"],"a":"to a cybercafe"},
+    {"q":"What are the names of the West End dancers?","o":["Cuddles and Bubbles","Fifi and Sarah","Fifi and Gigi","Cuddles and Gigi"],"a":"Cuddles and Bubbles"}
+  ] }
+];

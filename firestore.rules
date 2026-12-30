@@ -1,0 +1,58 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function mine(uid) { return signedIn() && request.auth.uid == uid; }
+    function profile() { return get(/databases/$(database)/documents/users/$(request.auth.uid)).data; }
+    function isTeacher() { return signedIn() && profile().role == 'teacher'; }
+    function classTeacher(code) { return get(/databases/$(database)/documents/classes/$(code)).data.teacher; }
+    function classOk(d) { return (d.classCode == '' && d.teacher == '') || (d.classCode != '' && classTeacher(d.classCode) == d.teacher); }
+    function shapeOk(d) {
+      return d.name is string && d.name.size() > 0 && d.name.size() <= 80
+        && d.progress is map && d.progress.size() <= 1000
+        && d.points is number && d.points >= 0 && d.points <= 100000;
+    }
+
+    match /users/{uid} {
+      // O aluno vê só o próprio perfil. O professor vê os alunos das próprias turmas.
+      allow read: if mine(uid) || (signedIn() && resource.data.teacher == request.auth.uid);
+      allow create: if mine(uid) && shapeOk(request.resource.data) && request.resource.data.points == 0
+        && request.resource.data.progress.size() == 0 && (
+          (request.resource.data.role == 'student' && classOk(request.resource.data)) ||
+          // Só vira professor quem souber o código guardado em config/teacher.
+          (request.resource.data.role == 'teacher' && request.resource.data.classCode == '' && request.resource.data.teacher == ''
+            && request.resource.data.teacherCode == get(/databases/$(database)/documents/config/teacher).data.code));
+      allow update: if (mine(uid) && shapeOk(request.resource.data) && classOk(request.resource.data)
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'classCode', 'teacher', 'progress', 'points']))
+        // O professor pode retirar um aluno da turma, e nada mais.
+        || (signedIn() && resource.data.teacher == request.auth.uid
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['classCode', 'teacher'])
+            && request.resource.data.classCode == '' && request.resource.data.teacher == '');
+      allow delete: if mine(uid);
+    }
+
+    match /classes/{code} {
+      // Quem tem o código pode abrir a turma; listar, só o dono.
+      allow get: if signedIn();
+      allow list: if signedIn() && resource.data.teacher == request.auth.uid;
+      allow create: if isTeacher() && request.resource.data.teacher == request.auth.uid && request.resource.data.code == code
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80;
+      allow update: if signedIn() && resource.data.teacher == request.auth.uid
+        && request.resource.data.teacher == resource.data.teacher && request.resource.data.code == code;
+      allow delete: if signedIn() && resource.data.teacher == request.auth.uid;
+    }
+
+    match /activities/{id} {
+      allow read: if signedIn() && (resource.data.owner == request.auth.uid
+        || (resource.data.stage == 'published' && resource.data.classCode != '' && resource.data.classCode == profile().classCode));
+      allow create, update: if isTeacher() && request.resource.data.owner == request.auth.uid
+        && (resource == null || resource.data.owner == request.auth.uid)
+        && request.resource.data.stage in ['draft', 'published']
+        && (request.resource.data.classCode == '' || classTeacher(request.resource.data.classCode) == request.auth.uid);
+      allow delete: if signedIn() && resource.data.owner == request.auth.uid;
+    }
+
+    // config/teacher guarda o código dos professores. Ninguém lê pelo site.
+    match /config/{doc} { allow read, write: if false; }
+  }
+}
