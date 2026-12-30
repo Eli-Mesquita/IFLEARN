@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFlearn</title>
+    <link rel="icon" href="images/Logo IFCE - P.png">
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="myscripts.js"></script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+    <style>
+        .bs-example{
+          margin: auto;
+        }
+        .modal-dialog iframe{
+            margin: 0 auto;
+            display: block;
+        }
+
+        #chatbase-bubble-button {
+          display: none !important;
+        }      
+    </style>
+    <script>
+    $(document).ready(function(){
+        /* Get iframe src attribute value i.e. YouTube video url
+        and store it in a variable */
+        var url = $("#cartoonVideo").attr('src');
+        
+        /* Assign empty url value to the iframe src attribute when
+        modal hide, which stop the video playing */
+        $("#myModal").on('hide.bs.modal', function(){
+            $("#cartoonVideo").attr('src', '');
+        });
+        
+        /* Assign the initially stored url back to the iframe src
+        attribute when modal is displayed again */
+        $("#myModal").on('show.bs.modal', function(){
+            $("#cartoonVideo").attr('src', url);
+        });
+    });
+    </script>
+<!-- flag icon css -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@6.14.0/css/flag-icons.min.css"/>
+</head>
+<body>
+    <!--Navbar-->
+<nav class="navbar navbar-dark text-bg-success fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="Index.html"><img src="images/Logo IFCE - white.png" alt="Logo" width="100" height="50" class="d-inline-block align-text-top"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+            <div class="offcanvas-header">
+                <a class="navbar-brand" href="Index.html"><img src="images/Logo IFCE - white.png" alt="Logo" width="100" height="50" class="d-inline-block align-text-top"></a>
+            <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"></h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="Index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Conteúdo
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-dark">
+                    <li><a class="dropdown-item" href="biblioteca.html">Biblioteca interativa</a></li>
+                    <li><a class="dropdown-item" href="atv002.html">Videoaulas</a></li>
+                    <li><a class="dropdown-item" href="ex001.html">Teste seu conhecimento</a></li>
+                    <li><a class="dropdown-item" href="games.html">Amplie seu vocabulário</a></li>
+                    <li><a class="dropdown-item" href="downloads.html">Materiais para baixar</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Ferramentas
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-dark">
+                      <li><a class="dropdown-item" href="https://www.oxfordlearnersdictionaries.com" target="_blank">Oxford Learner's Dictionary </a></li>
+                      <li><a class="dropdown-item" href="https://lyricstraining.com/" target="_blank">Lyrics Trainning</a></li>
+                      <li><a class="dropdown-item" href="https://writeandimprove.com/workbooks#/wi-workbooks/7485eb41-a047-4d23-ae25-5afb7387eba9" target="_blank">Write & Improve</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Questionário
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-dark">
+                      <li><a class="dropdown-item" href="Quest001.html">Professor</a></li>
+                      <li><a class="dropdown-item" href="Quest002.html">Aluno</a></li>
+                    </ul>
+                  </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">Sobre o Autor</a>
+                  </li>
+                  <li><hr></li>
+                  <li><div id="google_translate_element"></div>
+        
+                    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></li>
+                    <li><hr></li>
+              </ul>
+              <br>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-success" type="submit">Pesquisar</button>
+              </form>
+            </div>
+          </div>
+        </div>
+</nav>
+
+  <!-- virtual assistant button -->
+<div class="sticky-top" style="left: 85%; top: 70%;">
+  <div class="text-center">
+    <img src="images/buddy-150.png" alt="" style="width: 50%;">
+    <br>
+    <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">Can I help you?</button>
+  </div>
+</div>
+
+<!-- welcome txt -->
+<div class="container-fluid">
+<div class="px-1 py-5 my-5 mx-1 text-center">
+        <img class="d-block mx-auto mt-5 mb-4" src="images/Logo IFCE learn.png" alt="" width="150" height="80">
+        <h1 class="display-6 fw-bold">Welcome, everybody!</h1>
+        
+  <!-- Define the buttons that will  
+  change the language of the page  
+  and reload it -->
+  <div class="dropdown py-3">
+    <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+      Language
+    </button>
+    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+      <li><a class="dropdown-item" style="font-weight: bold; color: green;" onclick="changeLanguage('eng')">Portuguese  <span class="fi fi-br"></span></a> </li>
+      <li><a class="dropdown-item" style="font-weight: bold; color: red;" onclick="changeLanguage('es')">English <span class="fi fi-us"></span></a> </li>
+    </ul>
+  </div>
+
+  <div class="container-fluid ">
+    <div class=" text-center">
+      <div class="">
+  <!-- Define the content of the page 
+  that would be changed -->
+  
+  <p class="lead fs-5 mb-4" id="siteContent"> 
+    Sejam muito bem vindos ao <strong class="text-danger">IFlearn</strong>! Esta plataforma didática digital foi desenvolvida com o intuito de ajudar professores e alunos das mais diversas modalidades de cursos ofertados na rede de Institutos Federais a sistematizar e tornar mais eficientes e interativos os estudos em língua inglesa. Vamos aprender Inglês juntos, de qualquer lugar, através de livros interativos, videoaulas, atividades online e jogos para testar e ampliar o seu vocabulário.
+  </p> 
+
+</div>
+</div>
+</div>
+  
+  
+  <script> 
+    // Create a function to change 
+    // the hash value of the page 
+    function changeLanguage(lang) { 
+      location.hash = lang; 
+      location.reload(); 
+    } 
+  
+    // Define the language reload anchors 
+    var language = { 
+      eng: { 
+        welcome: "Sejam muito bem vindos ao IFlearn! Este ambiente virtual de aprendizagem foi desenvolvido com o intuito de ajudar professores e alunos das mais diversas modalidades de cursos ofertados na rede de Institutos Federais a sistematizar e tornar mais eficientes e interativos os estudos em língua inglesa. Vamos aprender Inglês juntos, de qualquer lugar, através de livros interativos, videoaulas, atividades online e jogos para testar e ampliar o seu vocabulário." 
+      }, 
+      es: { 
+        welcome: "Welcome, everybody! This virtual learning environment was developed to help teachers and students from various courses offered in the Federal Institutes network to systematize and make language studies more efficient and interactive. Let's learn English together, from anywhere, through interactive books, video lessons, online activities, and games to test and expand your vocabulary." 
+      }
+    }; 
+  
+    // Check if a hash value exists in the URL 
+    if (window.location.hash) { 
+  
+      // Set the content of the webpage  
+      // depending on the hash value 
+      if (window.location.hash == "#es") { 
+        siteContent.textContent = 
+          language.es.welcome; 
+      } 
+      else if (window.location.hash == "#hin") { 
+        siteContent.textContent = 
+          language.hin.welcome; 
+      } 
+    } 
+  </script> 
+
+  <!-- saiba mais -->
+  <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+  
+    <a href="saiba_mais.html"><button type="button" class="btn btn-outline-success btn-lg px-4 gap-3 fw-bold ">Leia mais</button></a>
+  <!-- Tutorial button (to Trigger Modal) -->
+  <a href="#myModal" data-toggle="modal"><button class="btn btn-outline-danger btn-lg px-4 gap-3 fw-bold">Tutorial</button></a>
+</div>
+</div>
+
+<!-- Modal HTML -->
+<div id="myModal" class="modal fade">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Vídeo Tutorial</h5>
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="embed-responsive embed-responsive-16by9">
+          <iframe id="videoPlayer" width="560" height="315" src="https://www.youtube.com/embed/uC7ZToLJFBw?si=NptRU7YrMid4bnh2" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  // Close the video player and modal body when the modal is closed
+  $('#myModal').on('hidden.bs.modal', function () {
+    var videoPlayer = document.getElementById('videoPlayer');
+    videoPlayer.src = videoPlayer.src; // Stop the video playback
+  });
+</script>
+</div>
+</div>
+
+<!-- swiper -->
+<div class="slide-container swiper">
+        <h1 class="display-6 fw-bold text-success text-center">Let's go!</h1>
+          <div class="slide-content">
+              <div class="card-wrapper swiper-wrapper">
+                <!-- interactive -->
+                  <a href="biblioteca.html">
+                    <div class="card swiper-slide" id="card">
+                        <div class="image-content">
+                            <span class="overlay"></span>
+                            <div class="card-image">
+                                <a href="biblioteca.html"><img src="images/mystery on london - thumb.jpg" alt="" class="card-img"></a>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h2 class="name">Interactive</h2>
+                            <p class="description">Pesquisas mostram que quanto mais você lê em língua inglesa, mais você desenvolve suas habilidades comunicativas.
+                            </p>
+                            <div class="bookbuttons">
+                                <a href="biblioteca.html"><button class="button" style="vertical-align:middle"><span>Read</span></button></a>
+                            </div>
+                        </div>
+                    </div>
+                  </a>
+                  <div class="card swiper-slide" id="card">
+                      <div class="image-content">
+                          <span class="overlay"></span>
+                          <div class="card-image">
+                              <a href="atv002.html"><img src="images/videoaulas_thumb.png" alt="" class="card-img"></a>
+                          </div>
+                      </div>
+                      <div class="card-content">
+                          <h2 class="name">Videos</h2>
+                          <p class="description"> Lições divertidas e envolventes que ajudarão você a melhorar suas habilidades de compreensão auditiva e fala em inglês</p>
+                          <div class="bookbuttons"><a href="atv002.html"><button class="button" style="vertical-align:middle"><span>Watch</span></button></a></div>
+                      </div>
+                  </div>
+                  <div class="card swiper-slide" id="card">
+                      <div class="image-content">
+                          <span class="overlay"></span>
+                          <div class="card-image">
+                              <a href="ex001.html"><img src="images/Atividade_thumb.png" alt="" class="card-img"></a>
+                          </div>
+                      </div>
+                      <div class="card-content">
+                          <h2 class="name">Exercises</h2>
+                          <p class="description"> Exercícios interativos desenvolvidos para ajudar você a praticar suas habilidades de leitura, escrita e compreensão auditiva em inglês.  </p>
+                          <div class="bookbuttons"><a href="ex001.html"><button class="button" style="vertical-align:middle"><span>Test</span></button></a></div>
+                      </div>
+                  </div>
+                  <div class="card swiper-slide" id="card">
+                      <div class="image-content">
+                          <span class="overlay"></span>
+                          <div class="card-image">
+                              <a href="games.html"><img src="images/games_thumb.png" alt="" class="card-img"></a>
+                          </div>
+                      </div>
+                      <div class="card-content">
+                          <h2 class="name">Games</h2>
+                          <p class="description"> Explore nossos jogos interativos e atividades para ampliar seu vocabulário e se tornar um falante mais confiante e competente em inglês</p>
+                          <div class="bookbuttons"><a href="games.html"><button class="button" style="vertical-align:middle"><span>Play</span></button></a></div>
+                      </div>
+                  </div>
+                  <div class="card swiper-slide" id="card">
+                      <div class="image-content">
+                          <span class="overlay"></span>
+                          <div class="card-image">
+                              <a href="downloads.html"><img src="images/downloads_thumb.png" alt="" class="card-img"></a>
+                          </div>
+                      </div>
+                      <div class="card-content">
+                          <h2 class="name">Downloads</h2>
+                          <p class="description"> Uma variedade de recursos disponíveis para download para você continuar aprendendo e se desenvolvendo no seu próprio ritmo. Aproveite!</p>
+                          <div class="bookbuttons">
+                              <a href="downloads.html"><button class="button" style="vertical-align:middle"><span>Download</span></button></a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="swiper-button-next swiper-navBtn"></div>
+          <div class="swiper-button-prev swiper-navBtn"></div>
+          <div class="swiper-pagination"></div>
+          <!-- Swiper JS -->
+          <script src="js/swiper-bundle.min.js"></script>
+          <!-- JavaScript -->
+          <script src="js/script.js"></script>
+</div>
+
+<!-- Teacher talk -->
+<div class="bg-dark text-secondary px-4 py-5 my-5 text-center">
+          <div class="py-5">
+            <h1 class="display-6 fw-bold text-white">Teacher talk</h1>
+            <div class="col-lg-6 mx-auto">
+              <p class="fs-5 mb-4">Fenômenos contemporâneos como a globalização e a inclusão digital imprimem na escola a necessidade da utilização da internet como meio de auxiliar no cenário educacional. Com isso, as línguas estrangeiras, principalmente a língua inglesa, parecem estar diretamente inseridas no que <strong class="text-danger">Pierre Levy</strong> chamou de aprendizagem mediada pelo computador ou CALL (Computer Assisted Language Learning ). Potencializar o processo de aprendizagem de Inglês como língua estrangeira (EFL) através do uso das Tecnologias da Informação e comunicação tem sido o objetivo de toda uma geração de professores e pesquisadores, como
+                <strong class="text-danger">Warschauer</strong> (1996), <strong class="text-danger">Leffa</strong> (2006), <strong class="text-danger">Chapelle</strong> (2003), que vêm dedicando as ultimas décadas ao propósito de unir as <strong> TICs </strong> à <strong>Educação</strong>, principalmente no que diz respeito ao ensino de línguas.</p>
+              <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                <a href="teacher_talk.html"><button type="button" class="btn btn-outline-success btn-lg px-4 me-sm-3 fw-bold">Leia mais</button></a>
+      
+              </div>
+            </div>
+          </div>
+</div>
+
+<!-- Contact form -->
+    <div class="container" style="padding-bottom: 5%;">
+      <div class=" text-center mt-5">
+
+          <h1 >Contact us now!</h1>
+          <div class="col-lg-6 mx-auto">
+              <p class="fs-5 mb-4">Você pode entrar em contato conosco para fazer parte deste projeto, contribuindo com as suas ideias e opiniões ou simplesmente para estudar e desenvolver suas habilidades comunicativas.</p>
+          </div>
+              
+          
+      </div>
+
+  
+  <div class="row ">
+    <div class="col-lg-8 mx-auto">
+      <div class="card mt-2 mx-auto p-4 bg-light">
+          <div class="card-body bg-light">
+          <div class = "container">
+                          <form action="https://formsubmit.io/send/7708e179-a844-4904-b2e0-1b885371a549" method="POST" id="contact-form" role="form" enctype="multipart/form-data">
+          <div class="controls">
+
+              <div class="row">
+                  <div class="col-md-6">
+                      <div class="form-group">
+                          <label for="form_name">Firstname *</label>
+                          <input id="form_name" type="text" name="name" class="form-control" placeholder="Please enter your firstname *" required="required" data-error="Firstname is required."> 
+                      </div>
+                  </div>
+                  <div class="col-md-6">
+                      <div class="form-group">
+                          <label for="form_lastname">Lastname *</label>
+                          <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="Please enter your lastname *" required="required" data-error="Lastname is required.">
+                                                          </div>
+                  </div>
+              </div>
+              <div class="row">
+                  <div class="col-md-6">
+                      <div class="form-group">
+                          <label for="form_email">Email *</label>
+                          <input id="form_email" type="email" name="email" class="form-control" placeholder="Please enter your email *" required="required" data-error="Valid email is required.">
+                          
+                      </div>
+                  </div>
+                  <div class="col-md-6">
+                      <div class="form-group">
+                          <label for="form_need">Please specify your need *</label>
+                          <select id="form_need" name="need" class="form-control" required="required" data-error="Please specify your need.">
+                              <option value="" selected disabled>--Select Your Issue--</option>
+                              <option >I have a request</option>
+                              <option >I have a question</option>
+                              <option >I have a suggestion</option>
+                              <option >Other</option>
+                          </select>
+                          
+                      </div>
+                  </div>
+              </div>
+              <div class="row">
+                  <div class="col-md-12">
+                      <div class="form-group">
+                          <label for="form_message">Message *</label>
+                          <textarea id="form_message" name="message" class="form-control" placeholder="Write your message here." rows="4" required="required" data-error="Please, leave us a message."></textarea
+                              >
+                          </div>
+
+                      </div>
+
+                      <div class="form-group">
+                        <input type="file" name="attachment" accept="image/png, image/jpeg, .pdf, .docx, .doc">
+                      </div>
+
+                      <input name="_redirect" type="hidden" id="name" value="https://eli-mesquita.github.io/IFLEARN/thanks.html">
+
+                  <div class="col-md-12">
+                      
+                      <input type="submit" class="btn btn-outline-success btn-send  pt-2 btn-block fw-bold" value="Send Message" >
+                  
+              </div>
+        
+              </div>
+      </div>
+       </form>
+      </div>
+          </div>
+  </div>
+      <!-- /.8 -->
+
+  </div>
+  <!-- /.row-->
+
+</div>
+</div>
+
+<!-- spacer -->
+<div style="height: 100px;"></div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+  <div class="offcanvas-header">
+    <h4 id="offcanvasRightLabel"></h4>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+<!--virtual assistant-->
+<iframe
+src="https://www.chatbase.co/chatbot-iframe/IXDlK2SVsjiZxLfCu8WXe"
+width="100%"
+style="height: 0%; min-height: 700px"
+frameborder="0"
+></iframe>
+
+<script>
+  window.embeddedChatbotConfig = {
+  chatbotId: "IXDlK2SVsjiZxLfCu8WXe",
+  domain: "www.chatbase.co"
+  }
+  </script>
+  <script
+  src="https://www.chatbase.co/embed.min.js"
+  chatbotId="IXDlK2SVsjiZxLfCu8WXe"
+  domain="www.chatbase.co"
+  defer>
+  </script>
+<!--  
+<div>
+  <h1></h1>
+  <form id="chat-form">
+      <label for="mytext">Enter your question:</label>
+      <br>
+      <input type="text" id="mytext" style="width: 80%;" required>
+      <button class="btn btn-danger" type="submit">ask</button>
+  </form>
+  <br>
+  <div>
+      <h2>Response:</h2> 
+      <textarea id="response" rows="20" style="width: 98%;" readonly></textarea>
+      <img src="images/favicon.ico" alt="" style="float: inline-end;">
+  </div>
+</div>
+
+<script src="script.js"></script>
+  -->
+  </div>
+</div>
+
+
+<!-- spacer -->
+<div style="height: 100px;"></div>
+
+
+<!--footer-->
+<div class="footer fixed-bottom" style="width: 100%;"> 
+<a href="https://ifce.edu.br/" target="_blank" rel="external" ><img width="130" src="images/Logo IFCE (2).png" alt="logo IFCE"></a>
+
+<!--Google translator-->
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<a href="https://ifce.edu.br/fortaleza/profept" target="_blank" rel="external"><img width="130" src="images/profept logo.png" alt=""></a>
+</div>
+    
+</body>
+</html>
